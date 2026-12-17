@@ -19,38 +19,7 @@ AI News Crawler collects public technology news and developer resources, analyse
 
 ## Pipeline
 
-~~~text
-RSS / GitHub API / Sample Data
-             |
-             v
-          Collector
-             |
-             v
-         Preprocess
-  URL normalisation / validation
-        / duplicate removal
-             |
-             v
-         LLM Insight
-  summary / category / keywords
-      / practical relevance
-             |
-       +-----+------+
-       |            |
-       v            v
-  LLM response   Fallback rules
-       |            |
-       +------+-----+
-              |
-              v
-        Report Generator
-          |     |     |
-          v     v     v
-         PDF   XLSX  JSON
-              |
-              v
-       Email / EML delivery
-~~~
+![AI News Crawler report pipeline](docs/diagrams/news-report-pipeline.svg)
 
 ## Technology
 
