@@ -19,38 +19,7 @@ AI News Crawler는 공개 기술 뉴스와 개발 자료를 수집하고, 선택
 
 ## 처리 흐름
 
-~~~text
-RSS / GitHub API / 샘플 데이터
-             |
-             v
-          Collector
-             |
-             v
-         Preprocess
-   URL 정규화 / 필드 검증
-        / 중복 제거
-             |
-             v
-         LLM Insight
-   요약 / 분류 / 키워드
-       / 실무 적용 포인트
-             |
-       +-----+------+
-       |            |
-       v            v
-     LLM 응답     백업 규칙
-       |            |
-       +------+-----+
-              |
-              v
-        Report Generator
-          |     |     |
-          v     v     v
-         PDF   XLSX  JSON
-              |
-              v
-          이메일 / EML
-~~~
+![AI News Crawler 처리 파이프라인](docs/diagrams/news-report-pipeline.svg)
 
 ## 기술 스택
 
